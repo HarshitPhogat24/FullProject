@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harshit Phogat – Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="profile-picture">
+      <img src="image.png" alt="Profile" />
+    </div>
+    <h1>Harshit</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="mailto:harshit240605@gmail.com">harshit240605@gmail.com</a>
+    </div>
+  </aside>
+  <main class="main-content">
+    <section id="hero" class="hero-section">
+      <div class="hero-text">
+        <h2>Hello, I'm</h2>
+        <h1>Harshit Phogat</h1>
+        <h3 class="hero-role">Aspiring Full Stack Web Developer</h3>
+        <p>Crafting responsive web solutions using modern technologies. Driven by curiosity and a passion for elegant, practical design.</p>
+        <a href="#projects" class="cta-btn">View My Work</a>
+      </div>
+      <img src="https://cdn.itm.ac.in/2024/05/tech-jobs-in-India--1--9.webp" alt="Work Desk" class="hero-img" />
+    </section>
+    <section id="about" class="content-section">
+      <h2>About Me</h2>
+      <p>
+        Third-year B.Tech CSE student at Central University of Haryana, aiming to become a Full Stack Web Developer.<br>
+        Currently learning <b>React</b>, <b>Node.js</b>, and building projects to strengthen my skills.<br>
+        Passionate about creating clean, responsive websites and practical solutions.
+      </p>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C++</li>
+      </ul>
+    </section>
+    <section id="experience" class="content-section">
+      <h2>Experience</h2>
+      <div class="experience-item">
+        <h3>Web Development Intern</h3>
+        <span>
+          <a href="https://www.linkedin.com/company/104328927/" target="_blank" rel="noopener">Apex Planet Software Pvt Ltd</a> • July 2025 – August 2025
+        </span>
+        <p>Worked on real-world web development projects, focusing on building dynamic and responsive user interfaces.</p>
+      </div>
+    </section>
+    <section id="projects" class="content-section">
+      <h2>Projects</h2>
+      <div class="projects-grid" id="projects-list">
+      </div>
+    </section>
+    <section id="contact" class="content-section">
+      <h2>Contact</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+          <input type="email" id="email" name="email" placeholder="Your Email" required>
+        </div>
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+    <footer>
+      <p>&copy; 2025 Harshit Phogat. All rights reserved. | <a href="mailto:harshit240605@gmail.com">Contact</a></p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
